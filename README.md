@@ -82,13 +82,17 @@ Confira se os registros foram importados corretamente.
 
 ## Análises SQL
 
+Seção a ser preenchida durante o desenvolvimento.
+
+## Dashboard Excel
+
 O projeto conta com um dashboard desenvolvido no Microsoft Excel, utilizando os resultados das consultas SQL executadas no PostgreSQL.
 
 O objetivo é apresentar indicadores e análises relacionados ao desempenho comercial, comportamento dos clientes e eficiência operacional do e-commerce.
 
 Acesso ao dashboard
 
-[Baixar arquivo Excel](dashboard/Dashboard e-commerce analysis.xlsx)
+[Baixar arquivo Excel](dashboard/Dashboard%20e-commerce%20analysis.xlsx)
 
 Análises desenvolvidas
 
@@ -105,10 +109,6 @@ Ferramentas utilizadas
 Microsoft Excel
 
 PostgreSQL
-
-## Dashboard Excel
-
-*Seção a ser preenchida durante o desenvolvimento.*
 
 ## Conclusões
 
