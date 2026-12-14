@@ -37,10 +37,14 @@ Os arquivos CSV originais não estão incluídos neste repositório.
 
 ```bash
 git clone https://github.com/viniciusv-erpdev/olist-ecommerce-analytics
-cd olist-analytics
+cd olist_ecommerce_analytics
 ```
 
 ### 3. Preparar os dados
+
+```bash
+mkdir -p data/raw
+```
 
 Baixe a base no Kaggle e extraia os nove arquivos CSV para:
 
