@@ -36,7 +36,7 @@ Os arquivos CSV originais não estão incluídos neste repositório.
 ### 2. Clonar o repositório
 
 ```bash
-git clone URL_DO_REPOSITORIO
+git clone https://github.com/viniciusv-erpdev/olist-ecommerce-analytics
 cd olist-analytics
 ```
 
