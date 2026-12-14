@@ -1,2 +1,5 @@
 # Arquivos csv do Kaggle
 data/raw/*.csv
+
+# Arquivos temporários do Microsoft Office
+~$*
