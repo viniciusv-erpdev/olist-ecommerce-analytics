@@ -86,7 +86,46 @@ Confira se os registros foram importados corretamente.
 
 ## Análises SQL
 
-Seção a ser preenchida durante o desenvolvimento.
+As consultas SQL foram desenvolvidas no PostgreSQL com o objetivo de investigar diferentes aspectos do desempenho comercial e operacional do e-commerce.
+
+As análises foram organizadas em quatro áreas:
+
+### 1. Desempenho comercial
+- Evolução mensal do faturamento e volume de vendas.
+- Identificação dos períodos com maior e menor volume de vendas.
+- Estados com maior número de vendas.
+- Relação entre faturamento e número de pedidos.
+
+### 2. Produtos e categorias
+- Identificação das categorias com maior faturamento.
+- Análise da quantidade de itens vendidos por categoria.
+- Análise da participação das categorias no faturamento total.
+- Identificação de valor médio da categoria por item vendido.
+
+### 3. Comportamento dos clientes
+- Identificação do ticket médio dos pedidos.
+- Identificação de clientes recorrentes e clientes com apenas uma compra.
+- Análise do ticket médio por estado.
+- Identificação dos clientes com maiores gastos.
+
+### 4. Desempenho operacional
+- Cálculo do tempo médio de entrega dos pedidos.
+- Análise dos pedidos entregues dentro e fora do prazo estimado.
+- Investigação da relação entre atrasos nas entregas e avaliações dos clientes.
+- Indentificação de estados com maior tempo médio de entrega.
+
+### Recursos SQL utilizados
+
+Durante o desenvolvimento das consultas, foram utilizados recursos do PostgreSQL, incluindo:
+
+- Agregações: `SUM()`, `COUNT()`, `AVG()`.
+- Agrupamentos e filtros: `GROUP BY`, `HAVING`, `WHERE`.
+- Relacionamentos entre tabelas: `INNER JOIN`, `LEFT JOIN`.
+- Expressões condicionais: `CASE WHEN`.
+- Subconsultas e CTEs (`WITH`).
+- Funções de data: `DATE_TRUNC()` e operações com intervalos.
+
+**Consultas:** [Acessar arquivos SQL](sql/analysis)
 
 ## Dashboard Excel
 
