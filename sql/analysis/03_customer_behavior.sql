@@ -152,4 +152,4 @@ inner join olist.customers as cus
 	on ord.customer_id = cus.customer_id
 where ord.order_status = 'delivered'
 group by produto, cliente
-order by gasto desc
+order by gasto desc;
