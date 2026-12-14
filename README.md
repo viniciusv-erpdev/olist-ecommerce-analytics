@@ -22,7 +22,7 @@ Fonte: https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
 
 A base contém aproximadamente 100 mil pedidos de comércio eletrônico brasileiro, realizados entre 2016 e 2018.
 
-Os arquivos CSV originais não estão incluídos neste repositório. Consulte as condições de uso e atribuição da fonte.
+Os arquivos CSV originais não estão incluídos neste repositório. 
 
 ## Como reproduzir o projeto
 
@@ -82,7 +82,29 @@ Confira se os registros foram importados corretamente.
 
 ## Análises SQL
 
-*Seção a ser preenchida durante o desenvolvimento.*
+O projeto conta com um dashboard desenvolvido no Microsoft Excel, utilizando os resultados das consultas SQL executadas no PostgreSQL.
+
+O objetivo é apresentar indicadores e análises relacionados ao desempenho comercial, comportamento dos clientes e eficiência operacional do e-commerce.
+
+Acesso ao dashboard
+
+[Baixar arquivo Excel](dashboard/Dashboard e-commerce analysis.xlsx)
+
+Análises desenvolvidas
+
+Desempenho comercial: evolução das vendas, faturamento e ticket médio.
+
+Clientes: comportamento de compra, recorrência e distribuição geográfica.
+
+Produtos e categorias: desempenho e participação no faturamento.
+
+Desempenho operacional: prazos de entrega e relação entre atrasos e avaliações dos clientes.
+
+Ferramentas utilizadas
+
+Microsoft Excel
+
+PostgreSQL
 
 ## Dashboard Excel
 
