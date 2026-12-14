@@ -90,6 +90,10 @@ O projeto conta com um dashboard desenvolvido no Microsoft Excel, utilizando os 
 
 O objetivo é apresentar indicadores e análises relacionados ao desempenho comercial, comportamento dos clientes e eficiência operacional do e-commerce.
 
+### Prévia do dashboard
+
+![Dashboard de E-commerce](images/dashboard_preview.png)
+
 Acesso ao dashboard
 
 [Baixar arquivo Excel](dashboard/Dashboard%20e-commerce%20analysis.xlsx)
