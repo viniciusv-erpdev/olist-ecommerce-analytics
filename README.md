@@ -159,7 +159,35 @@ PostgreSQL
 
 ## Conclusões
 
-*Seção a ser preenchida após a análise.*
+Ao analisar a base de dados de e-commerce da Olist, foi possível extrair informações importantes sobre o comportamento dos consumidores, a logística e os produtos comercializados. Entre as principais descobertas, destacam-se as diferenças no ticket médio entre os estados brasileiros, a relação entre entregas realizadas fora do prazo e avaliações negativas, e o percentual de clientes recorrentes.
+
+A transformação desses dados em um dashboard facilita a visualização de métricas relevantes para o modelo de negócio analisado, contribuindo para a identificação de oportunidades e auxiliando na tomada de decisões estratégicas, considerando as características do mercado consumidor e as possibilidades logísticas.
+
+A seguir, apresenta-se um breve resumo dos principais resultados identificados ao longo do projeto.
+
+1. Ticket médio por estado
+
+Durante essa análise, constatou-se que o estado da Paraíba possui o maior ticket médio entre os estados analisados, com R$ 266,60, mas apresenta uma quantidade relativamente baixa de pedidos, totalizando 517.
+
+Esse resultado pode favorecer a investigação de estratégias para ampliar o volume de compras na região, como campanhas de marketing regional, benefícios para a primeira compra e programas de fidelização.
+
+Já o estado de São Paulo apresentou o menor ticket médio, com R$ 142,48, porém registrou a maior quantidade de pedidos no período analisado, totalizando 40.500.
+
+Esse cenário representa uma oportunidade para investigar estratégias de aumento do valor médio por compra, como recomendações personalizadas de produtos, ofertas de itens de maior valor agregado e condições especiais de frete.
+
+2. Relação entre entregas fora do prazo e avaliações negativas
+
+Uma das análises mais interessantes sobre o desempenho operacional foi o cruzamento entre os dados de avaliações dos clientes e os prazos de entrega dos pedidos.
+
+A análise revelou que pedidos entregues fora do prazo apresentaram aproximadamente 73% de avaliações negativas, enquanto aqueles entregues dentro do prazo registraram cerca de 17%. Dessa forma, a proporção de avaliações negativas foi aproximadamente 4,3 vezes maior entre os pedidos atrasados.
+
+Esse resultado evidencia uma associação relevante entre atrasos nas entregas e insatisfação dos clientes, indicando oportunidades de melhoria no planejamento e acompanhamento das operações logísticas.
+
+3. Percentual de clientes recorrentes
+
+Em relação à recorrência de compras, a análise revelou que apenas 3% dos clientes realizaram mais de uma compra durante o período analisado.
+
+Esse resultado indica uma oportunidade de melhoria na retenção de clientes, incentivando a investigação de estratégias como programas de fidelização, benefícios para compras recorrentes e campanhas direcionadas a consumidores que já realizaram uma primeira compra.
 
 ## Autoria
 
